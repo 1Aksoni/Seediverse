@@ -4,7 +4,7 @@ Applies to this repository and its descendants.
 
 ## Current authorization
 
-Phase 2 authorized. Build and verify the playable Phaser prototype. Stop before Phase 3. No persistent storage, archive or commercial integrations. See [ROADMAP.md](ROADMAP.md).
+Chapter 1 of The Last Seed is authorized on last-seed-awakening. Keep the original simulation and tests intact. No Chapter 2 implementation, storage, archive or commercial integrations. See AWAKENING.md.
  
 Keep species data-driven and test both evolution paths. Real-time visual motion must never advance a turn. Design direct manipulation with equivalent tap and keyboard paths. Preserve every completed planet as a lightweight read-only record in the eventual MVP.
 

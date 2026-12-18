@@ -1,7 +1,7 @@
 {
   "name": "seediverse",
   "version": "0.1.0",
-  "description": "Seediverse gameplay validation",
+  "description": "Seediverse — The Last Seed, Chapter 1",
   "scripts": {
     "test": "node --test tests/*.test.ts",
     "typecheck": "tsc --noEmit",
@@ -9,7 +9,7 @@
     "dev": "vite",
     "build": "npm run typecheck && vite build",
     "lint": "biome lint src tests",
-    "browser": "node tests/browser.mjs"
+    "browser": "node tests/awakening.mjs"
   },
   "license": "UNLICENSED",
   "type": "module",

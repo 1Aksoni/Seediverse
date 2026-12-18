@@ -1,0 +1,423 @@
+:root {
+	background: #090c25;
+	color: #fff5de;
+	font:
+		600 18px Nunito,
+		sans-serif;
+	color-scheme: dark;
+}
+* {
+	box-sizing: border-box;
+}
+body {
+	margin: 0;
+	overflow: hidden;
+}
+#space,
+#ui {
+	position: fixed;
+	inset: 0;
+}
+#space canvas {
+	width: 100% !important;
+	height: 100% !important;
+	display: block;
+}
+#ui {
+	text-align: center;
+	background: linear-gradient(
+		#030822a6,
+		transparent 30%,
+		transparent 67%,
+		#070920c7
+	);
+	user-select: none;
+}
+h1,
+h2,
+h3 {
+	font:
+		600 clamp(22px, 4vh, 46px) Cinzel,
+		serif;
+	margin: 0;
+	color: #fff3cf;
+	text-shadow: 0 2px 17px #130f36;
+}
+button {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	gap: 9px;
+	min-height: 46px;
+	min-width: 46px;
+	border: none;
+	border-radius: 40px;
+	font:
+		800 16px Nunito,
+		sans-serif;
+	cursor: pointer;
+	color: inherit;
+	background: none;
+	touch-action: manipulation;
+}
+button:focus-visible {
+	outline: 3px solid #ffe6a4;
+	outline-offset: 3px;
+}
+button:hover {
+	filter: brightness(1.2);
+}
+svg {
+	width: 21px;
+	height: 21px;
+}
+nav {
+	position: absolute;
+	top: max(18px, env(safe-area-inset-top));
+	left: 2%;
+	right: 2%;
+	display: flex;
+	gap: 9px;
+	pointer-events: none;
+	z-index: 2;
+}
+nav div {
+	flex: 1;
+}
+nav button {
+	pointer-events: auto;
+}
+.round,
+.glass,
+.spell,
+.back {
+	background: #0e1535be;
+	border: 1px solid #ffe9c859;
+}
+.glass,
+.spell,
+.primary {
+	padding: 0 22px;
+}
+.primary {
+	background: linear-gradient(#fff1c5, #ffc36c);
+	color: #442037;
+	box-shadow:
+		inset 0 0 0 2px #ffefbd,
+		0 3px #b87846,
+		0 2px 20px #ffb65045;
+	min-height: 52px;
+	font-size: 18px;
+}
+header,
+footer {
+	position: absolute;
+	left: 0;
+	right: 0;
+	pointer-events: none;
+}
+header {
+	top: max(4vh, env(safe-area-inset-top));
+}
+.brand {
+	top: 12%;
+}
+h1 {
+	font-size: min(8.6vw, 12vh);
+	line-height: 1.35;
+	letter-spacing: 0.022em;
+	color: #fff4d5;
+}
+.label,
+.brand p,
+.dialogue b {
+	font-size: 13px;
+	font-weight: 800;
+	color: #ffdf9b;
+	letter-spacing: 0.21em;
+	text-transform: uppercase;
+	text-shadow: 0 1px 5px #090b21;
+}
+.brand .label {
+	font-size: clamp(14px, 2.5vh, 25px);
+	letter-spacing: 0.53em;
+}
+.brand p {
+	margin: 0;
+	color: white;
+}
+.progress {
+	font-weight: 800;
+	font-size: 16px;
+	letter-spacing: 0.04em;
+	color: #cdfcff;
+	text-shadow: 0 2px 6px #080b20;
+}
+footer {
+	bottom: max(5vh, env(safe-area-inset-bottom));
+	display: flex;
+	align-items: center;
+	flex-direction: column;
+	gap: 16px;
+}
+footer button,
+.back {
+	pointer-events: auto;
+}
+.brand + footer {
+	bottom: 11%;
+}
+.brand + footer .primary {
+	font-size: 20px;
+	min-height: 60px;
+	padding: 0 37px;
+}
+.dialogue {
+	max-width: min(92vw, 620px);
+	line-height: 1.38;
+	text-wrap: balance;
+	text-shadow:
+		0 1px 6px #040923,
+		0 1px 18px #040923;
+	font-size: 19px;
+}
+.dialogue b {
+	display: block;
+	margin-bottom: 5px;
+}
+.row {
+	display: flex;
+	gap: 12px;
+}
+.back {
+	position: absolute;
+	top: 52%;
+	left: 2%;
+	font-size: 34px;
+	padding: 0 15px;
+}
+.back span {
+	font-size: 15px;
+}
+.hit {
+	position: absolute;
+	transform: translate(-50%, -50%);
+	width: clamp(48px, 9vh, 82px);
+	height: clamp(48px, 9vh, 82px);
+	font-size: 32px;
+	border: 1px solid #fffbd046;
+	box-shadow: 0 0 16px #fffab629;
+}
+.hit:hover,
+.ready {
+	border-color: #fff1aa;
+	box-shadow:
+		0 0 24px #ffdc79,
+		inset 0 0 15px #ffe89799;
+}
+.pool,
+.sounding,
+.rune,
+.healed {
+	width: 54px;
+	height: 54px;
+	background: #132442cc;
+	border-color: #a5ecff;
+}
+.sounding,
+.healed {
+	color: #341637;
+	background: #ffe38a;
+	box-shadow: 0 0 28px #fff2a3;
+}
+.spell.active {
+	background: #174960;
+	border-color: #9cfff6;
+	color: #affff8;
+	box-shadow: 0 0 18px #58caff42;
+}
+.spell[data-id="sun"].active {
+	background: #714429;
+	color: #fff4b4;
+	border-color: #ffdc7b;
+}
+.rune svg {
+	width: 30px;
+	height: 30px;
+	color: #ffecbc;
+}
+dialog {
+	width: min(430px, 92vw);
+	padding: 24px 28px;
+	text-align: center;
+	background: linear-gradient(155deg, #253257, #0c122b);
+	border: 1px solid #fcd49f8a;
+	border-radius: 26px;
+	color: #ffffef;
+}
+dialog::backdrop {
+	background: #070d2994;
+	backdrop-filter: blur(4px);
+}
+dialog .round {
+	float: right;
+}
+dialog h2 {
+	margin: 44px 0 15px;
+	font-size: 27px;
+}
+dialog h3 {
+	font-size: 20px;
+	margin-top: 20px;
+}
+dialog button {
+	margin: 5px;
+}
+article {
+	border-top: 1px solid #c0deff40;
+	padding: 15px 0;
+}
+article b {
+	color: #ffdc8e;
+}
+article p {
+	font-size: 16px;
+	margin: 7px;
+}
+@media (max-width: 670px) {
+	nav {
+		gap: 4px;
+		top: max(9px, env(safe-area-inset-top));
+	}
+	.mission {
+		top: max(9vh, 62px);
+	}
+	h1 {
+		font-size: 11vw;
+	}
+	.brand {
+		top: 17%;
+	}
+	.brand p,
+	.label {
+		font-size: 11px;
+	}
+	.back {
+		top: 24%;
+		padding: 0;
+	}
+	.back span {
+		display: none;
+	}
+	.dialogue {
+		font-size: 16px;
+	}
+	footer {
+		bottom: max(4vh, env(safe-area-inset-bottom));
+	}
+	.hit {
+		width: 49px;
+		height: 49px;
+		font-size: 25px;
+	}
+}
+@media (max-height: 640px) {
+	.mission {
+		top: 8px;
+	}
+	.mission h2 {
+		font-size: 18px;
+	}
+	.mission .label {
+		font-size: 10px;
+	}
+	.progress {
+		font-size: 12px;
+	}
+	footer {
+		bottom: 7px;
+		gap: 4px;
+	}
+	.dialogue {
+		font-size: 14px;
+	}
+	.dialogue b {
+		display: inline;
+		margin-right: 6px;
+		font-size: 11px;
+	}
+	footer button,
+	footer .primary {
+		min-height: 41px;
+		font-size: 15px;
+	}
+	.back {
+		top: 30%;
+		padding: 0;
+	}
+	.back span {
+		display: none;
+	}
+	.hit {
+		width: 44px;
+		height: 44px;
+	}
+}
+@media (max-width: 590px) and (max-height: 640px) {
+	.mission {
+		top: 56px;
+	}
+}
+@media (max-height: 450px) and (orientation: landscape) {
+	.mission {
+		top: 5px;
+	}
+	.mission .label {
+		display: none;
+	}
+	.mission h2 {
+		font-size: 15px;
+	}
+	.back {
+		top: 31%;
+	}
+	footer {
+		flex-direction: row;
+		justify-content: center;
+		gap: 8px;
+	}
+	.dialogue {
+		max-width: 51%;
+		font-size: 13px;
+	}
+	footer .glass,
+	footer .spell {
+		padding: 0 10px;
+	}
+	.brand {
+		top: 4%;
+	}
+	.brand + footer {
+		bottom: 4%;
+	}
+	.brand + footer .primary {
+		min-height: 42px;
+		font-size: 16px;
+	}
+}
+.lantern {
+	width: 46px;
+	height: 46px;
+	box-shadow: none;
+	border: none;
+}
+@media (max-width: 670px) {
+	.mission h2 {
+		font-size: min(6.4vw, 27px);
+	}
+}
+@media (max-height: 450px) and (orientation: landscape) {
+	.mission h2 {
+		font-size: 15px;
+	}
+}

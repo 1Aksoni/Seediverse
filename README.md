@@ -1,4 +1,15 @@
-# Seediverse — One Seed, Infinite Worlds
+# Seediverse — The Last Seed
+
+This branch opens **Chapter I · The Awakening**. [Read the chapter guide](AWAKENING.md) for controls, tests, implementation and playtest notes. [View the opening scene](screenshots/awakening/title.png).
+
+Run npm ci on a fresh checkout, then npm run dev -- --host 127.0.0.1. Progress is session-only.
+
+---
+
+## Original prototype on main · One Seed, Infinite Worlds
+
+The following instructions describe the preserved Phase 2 game at commit 0a78ec5.
+
 
 Phase 2 browser prototype. Use Node 24 and npm. From this directory run
 
